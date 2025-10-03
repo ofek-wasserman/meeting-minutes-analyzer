@@ -16,10 +16,6 @@ __pycache__/
 *.m4a
 *.flac
 
-# Generated outputs
-*.md
-outputs/
-
 # IDE files
 .vscode/
 .idea/
